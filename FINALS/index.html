@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChanArts | Home</title>
+    <meta name="description" content="Portfolio of Christian Nepomuceno showcasing pixel art, digital illustrations, 3D models, and animations.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Chan<span>Arts</span></a>
+
+            <ul class="nav-links">
+    		<li><a href="index.html" id="nav-home" class="active">Home</a></li>
+    		<li><a href="about.html" id="nav-about">About</a></li>
+    		<li><a href="index.html#projects" id="nav-projects">Projects</a></li>
+    		<li><a href="contact.html" id="nav-contact">Contact</a></li>
+	    </ul>
+
+            <button id="theme-toggle" class="btn-toggle">🌙 NightMode</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Hi, I'm Neps</h1>
+            <p>
+                An aspiring Digital Artist passionate about sculpting 3D models,
+                creating pixel art, and illustrating imaginative worlds.
+            </p>
+            <a href="#projects" class="btn-primary">Explore my Artworks</a>
+        </div>
+    </section>
+
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <h2>Featured Artworks</h2>
+            <hr class="divider">
+
+            <div class="projects-grid">
+
+                <div class="project-card" onclick="openLightbox('Image/Suga Stairs.png')">
+                    <img class="project-img" src="Image/Suga Stairs.png" alt="Your Name Pixel Art">
+
+                    <div class="project-info">
+                        <h3>Your Name</h3>
+                        <p>A pixel art illustration of the iconic Suga Shrine stairs from <em>Your Name</em>.</p>
+
+                        <a href="javascript:void(0)"
+                           class="project-link"
+                           onclick="openLightbox('Image/Suga Stairs.png')">
+                            View Project &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card" onclick="openLightbox('Image/commission.png')">
+                    <img class="project-img" src="Image/commission.png" alt="Valentine Commission Artwork">
+
+                    <div class="project-info">
+                        <h3>Commission</h3>
+                        <p>A custom digital illustration created for a Valentine's Day commission.</p>
+
+                        <a href="javascript:void(0)"
+                           class="project-link"
+                           onclick="openLightbox('Image/commission.png')">
+                            View Project &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card" onclick="openLightbox('Image/3D.png')">
+                    <img class="project-img" src="Image/3D.png" alt="Frieren 3D Weapon Models">
+
+                    <div class="project-info">
+                        <h3>Frieren Weapons</h3>
+                        <p>3D renders of weapons inspired by the world of <em>Frieren: Beyond Journey's End</em>.</p>
+
+                        <a href="javascript:void(0)"
+                           class="project-link"
+                           onclick="openLightbox('Image/3D.png')">
+                            View Project &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card" onclick="openLightbox('Image/kiki wallpaper.gif')">
+                    <img class="project-img"
+                         src="Image/kiki wallpaper.gif"
+                         alt="Pixel animation of Kiki flying on her broom">
+
+                    <div class="project-info">
+                        <h3>Kiki's Delivery Service</h3>
+                        <p>A pixel animation of Kiki gliding across the sky, inspired by the iconic scenes from <em>Kiki's Delivery Service</em>.</p>
+
+                        <a href="javascript:void(0)"
+                           class="project-link"
+                           onclick="openLightbox('Image/kiki wallpaper.gif')">
+                            View Project &rarr;
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ChanArts. All rights reserved.</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="Full Artwork Preview">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

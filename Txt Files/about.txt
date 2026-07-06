@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChanArts | About</title>
+    <meta name="description" content="Learn more about Christian Nepomuceno, an aspiring digital artist specializing in pixel art, 3D modeling, and digital illustrations.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Chan<span>Arts</span></a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <button id="theme-toggle" class="btn-toggle">🌙 NightMode</button>
+    </nav>
+</header>
+
+<section id="about" class="section-padding">
+    <div class="container-about-container">
+
+        <div class="about-image">
+            <img src="Image/Personal Pic.jpg" alt="Portrait of Christian Nepomuceno">
+        </div>
+
+        <h2>About Me</h2>
+        <hr class="divider">
+
+        <p>
+            I am an IT student specializing in Digital Arts with a passion for visual storytelling
+            through 3D design, pixel art, and short animations. My goal is to combine creativity
+            with technology to create engaging digital experiences while pursuing a career in the
+            animation industry.
+        </p>
+
+    </div>
+</section>
+
+<section id="skills" class="section-padding bg-light">
+
+    <div class="container">
+
+        <h2>My Skills</h2>
+        <hr class="divider">
+
+        <div class="skills-grid">
+
+            <div class="skill-category">
+                <h3>Technical Skills</h3>
+
+                <ul>
+                    <li>Pixel Studio</li>
+                    <li>Clip Studio Paint</li>
+                    <li>Photoshop</li>
+                    <li>Java</li>
+                    <li>C++</li>
+                    <li>Python</li>
+                    <li>Database</li>
+                    <li>Networking</li>
+                </ul>
+
+            </div>
+
+            <div class="skill-category">
+
+                <h3>Soft Skills</h3>
+
+                <ul>
+                    <li>Conceptualization</li>
+                    <li>Visual Storytelling</li>
+                    <li>Team Collaboration</li>
+                    <li>Time Management</li>
+                    <li>Effective Communication</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="tech-icons-row-outside">
+            <img src="Image/ps.png" alt="Pixel Studio">
+            <img src="Image/csp.png" alt="Clip Studio Paint">
+            <img src="Image/photoshop.png" alt="Photoshop">
+            <img src="Image/java.png" alt="Java">
+            <img src="Image/cpp.png" alt="C++">
+            <img src="Image/python.png" alt="Python">
+            <img src="Image/oracle.png" alt="Oracle Database">
+            <img src="Image/cisco.png" alt="Cisco Networking">
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 ChanArts. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
